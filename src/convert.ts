@@ -7,7 +7,7 @@ async function main() {
 
   // KHÔNG hardcode mnemonic trong code thật. Dùng env thay vì commit lên git.
   const mnemonic =
-    "search armor citizen laugh fine correct network priority subject point powder spike";
+    "";
 
   const seed = mnemonicToMiniSecret(mnemonic); // Uint8Array(32)
 
